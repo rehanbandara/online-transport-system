@@ -1,0 +1,121 @@
+-- Create the database
+CREATE DATABASE onlinetransportsystem;
+USE onlinetransportsystem;
+
+
+
+
+-- Create the rideinfo table
+CREATE TABLE rideinfo (
+    rideid INT AUTO_INCREMENT PRIMARY KEY,
+    startdestination VARCHAR(50) NOT NULL,
+    enddestination VARCHAR(50) NOT NULL,
+    ride_date DATE NOT NULL,
+    ride_time TIME NOT NULL,
+    phonenumber VARCHAR(20) NOT NULL
+);
+
+-- Insert values into rideinfo
+INSERT INTO rideinfo (startdestination, enddestination, ride_date, ride_time, phonenumber)
+VALUES 
+    ('Colombo', 'Kandy', '2025-05-01', '10:30:00', '0771234567'),
+    ('Jaffna', 'Colombo', '2025-05-22', '13:08:00', '0779876543'),
+    ('Galle', 'Matara', '2025-06-10', '08:15:00', '0712345678'),
+    ('Negombo', 'Kurunegala', '2025-07-20', '14:45:00', '0756789123'),
+    ('Pilimathalawa', 'Kadugannawa', '2025-06-22', '16:24:00', '0112233445'), -- Fixed year
+    ('Anuradhapura', 'Polonnaruwa', '2025-08-05', '09:30:00', '0765432198'),
+    ('Batticaloa', 'Trincomalee', '2025-09-12', '18:50:00', '0723456789'),
+    ('Rathnapura', 'Avissawella', '2025-10-25', '11:20:00', '0745678912'),
+    ('Badulla', 'Nuwara Eliya', '2025-11-30', '15:10:00', '0789012345'),
+    ('Hambantota', 'Tangalle', '2025-12-15', '07:55:00', '0701234567');
+
+
+
+
+
+
+
+-- Create the driverinfo table
+
+CREATE TABLE driverinfo (
+    name VARCHAR(50) NULL,
+    lic_num VARCHAR(45) NOT NULL PRIMARY KEY,
+    dob DATE NULL,
+    p_num VARCHAR(20) NOT NULL,
+    email VARCHAR(50) NULL,
+    vehicle_t VARCHAR(45) NOT NULL,
+    vehicle_num VARCHAR(45) NOT NULL
+);
+
+-- Insert values into driverinfo
+INSERT INTO driverinfo (name, lic_num, dob, p_num, email, vehicle_t, vehicle_num) 
+VALUES
+    ('John Doe', 'LIC12345', '1985-07-23', '9876543210', 'john@example.com', 'Car', 'ABC123'),
+    ('Jane Smith', 'LIC67890', '1990-05-17', '8765432109', 'jane@example.com', 'Bike', 'XYZ987'),
+    ('Mike Johnson', 'LIC11223', '1982-09-12', '7654321098', 'mike@example.com', 'Truck', 'LMN456'),
+    ('Emily Brown', 'LIC33445', '1995-02-28', '6543210987', 'emily@example.com', 'Van', 'OPQ789'),
+    ('Chris Wilson', 'LIC55667', '1988-11-03', '5432109876', 'chris@example.com', 'Bus', 'RST234');
+
+
+
+
+
+
+
+-- Create the user1 table
+CREATE TABLE userinfo (
+    userid INT AUTO_INCREMENT PRIMARY KEY,
+    fname VARCHAR(50) NOT NULL,
+    email VARCHAR(50) NOT NULL,
+    nic VARCHAR(20) NOT NULL,
+    date_of_birth DATE NULL,
+    country VARCHAR(50) NULL,
+    province VARCHAR(50) NULL,
+    district VARCHAR(50) NULL,
+    housenumber VARCHAR(20) NULL,
+    street VARCHAR(100) NULL,
+    hometown VARCHAR(50) NULL,
+    phonenumber VARCHAR(20) NOT NULL,
+    gender ENUM('Male', 'Female', 'Other') NOT NULL,
+    password VARCHAR(255) NOT NULL
+);
+
+
+
+-- Insert values into userinfo
+INSERT INTO userinfo (fname, email, nic, date_of_birth, country, province, district, housenumber, street, hometown, phonenumber, gender, password)
+VALUES
+    ('Kevin Smith', 'kevin@example.com', 'NIC12345678', '1990-04-15', 'United Kingdom', 'England', 'London', '12A', 'Baker Street', 'London', '07123456789', 'Male', 'securepass123'),
+    ('Emma Johnson', 'emma@example.com', 'NIC87654321', '1995-06-22', 'United Kingdom', 'England', 'Manchester', '34B', 'King Street', 'Manchester', '07234567890', 'Female', 'mypassword321'),
+    ('James Brown', 'james@example.com', 'NIC56789012', '1988-11-05', 'United Kingdom', 'England', 'Birmingham', '78C', 'Queen Avenue', 'Birmingham', '07345678901', 'Male', 'passJames456'),
+    ('Sophia Lee', 'sophia@example.com', 'NIC09876543', '1992-02-14', 'United Kingdom', 'England', 'Liverpool', '56D', 'Victoria Road', 'Liverpool', '07456789012', 'Female', 'SophiaSecure999'),
+    ('Daniel Wilson', 'daniel@example.com', 'NIC34567890', '2000-09-30', 'United Kingdom', 'England', 'Leeds', '90E', 'Oxford Street', 'Leeds', '07567890123', 'Male', 'DanielPass777');
+
+
+
+
+
+
+-- Create the packagedelinfo table
+CREATE TABLE packagedelinfo (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    type VARCHAR(50) NULL,
+    description VARCHAR(800) NULL,
+    receiverName VARCHAR(50) NULL,
+    receiverAddress VARCHAR(100) NULL,
+    receiverPhone VARCHAR(20) NULL,
+    nic VARCHAR(20) NULL,
+    senderName VARCHAR(50) NULL,
+    senderAddress VARCHAR(100) NULL,
+    senderPhone VARCHAR(20) NULL
+) ENGINE=InnoDB AUTO_INCREMENT=222 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+-- Sample data insertion
+INSERT INTO packagedelinfo (type, description, receiverName, receiverAddress, receiverPhone, nic, senderName, senderAddress, senderPhone)
+VALUES
+    ('Documents', 'Legal papers for signature.', 'Oliver Green', '22 Maple Street, London', '07123456789', 'NIC12345678', 'James White', '10 Baker Street, London', '07234567890'),
+    ('Electronics', 'Smartphone package with accessories.', 'Emily Brown', '45 High Street, Manchester', '07345678901', 'NIC87654321', 'Robert Black', '32 Queen Avenue, Birmingham', '07456789012'),
+    ('Clothing', 'Designer wear for the receiver.', 'Sophia Wilson', '78 Victoria Road, Liverpool', '07567890123', 'NIC56789012', 'Daniel Carter', '90 Oxford Street, Leeds', '07678901234'),
+    ('Books', 'Educational textbooks.', 'Jacob Thomas', '12 King Street, Nottingham', '07789012345', 'NIC09876543', 'Emma Watson', '67 Elm Avenue, Bristol', '07890123456'),
+    ('Food', 'Specialty organic food products.', 'Isabella Moore', '99 Park Lane, Birmingham', '07901234567', 'NIC34567890', 'William Harris', '54 Thames Road, London', '07012345678');
+
