@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app 
+    xmlns="http://xmlns.jcp.org/xml/ns/javaee" 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://xmlns.jcp.org/xml/ns/javaee 
+        http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+    version="3.1">
+
+	 <!-- Common -->
+    <display-name>Online Transport System</display-name>
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+   
+	<!-- Passenger - Kevin -->
+    <!-- Servlet Definitions --> 
+    <servlet>
+        <servlet-name>CreateRide</servlet-name>
+        <servlet-class>servlet.CreateRide</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ReadRide</servlet-name>
+        <servlet-class>servlet.ReadRide</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>UpdateRide</servlet-name>
+        <servlet-class>servlet.UpdateRide</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>DeleteRide</servlet-name>
+        <servlet-class>servlet.DeleteRide</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ViewPassengerProfile</servlet-name>
+        <servlet-class>servlet.ViewPassengerProfile</servlet-class>
+    </servlet>
+
+	<!-- Passenger - Kevin -->
+    <!-- Servlet Mappings -->
+    <servlet-mapping>
+        <servlet-name>CreateRide</servlet-name>
+        <url-pattern>/createride</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ReadRide</servlet-name>
+        <url-pattern>/readride</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>UpdateRide</servlet-name>
+        <url-pattern>/updateride</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>DeleteRide</servlet-name>
+        <url-pattern>/deleteride</url-pattern>
+    </servlet-mapping>
+	
+
+ 
+     <servlet>
+        <servlet-name>Createdriver</servlet-name>
+        <servlet-class>servlet.Createdriver</servlet-class>
+        
+    </servlet>
+    
+    
+     <servlet>
+        <servlet-name>Readedriver</servlet-name>
+        <servlet-class>servlet.Readedriver</servlet-class>
+        
+    </servlet>
+    
+     <servlet>
+        <servlet-name>Updatedriver</servlet-name>
+        <servlet-class>servlet.Updatedriver</servlet-class>
+        
+    </servlet>
+    
+    
+    <servlet>
+        <servlet-name>singleDataButton</servlet-name>
+        <servlet-class>servlet.singleDataButton</servlet-class>
+        
+    </servlet>
+    
+    
+     <servlet>
+        <servlet-name>Deletedriver</servlet-name>
+        <servlet-class>servlet.Deletedriver</servlet-class>
+        
+    </servlet>
+    
+    
+     <servlet>
+        <servlet-name>login_driver</servlet-name>
+        <servlet-class>servlet.login_driver</servlet-class>
+        
+    </servlet>
+    
+    
+    <servlet>
+        <servlet-name>Update_driverProfile</servlet-name>
+        <servlet-class>servlet.Update_driverProfile</servlet-class>
+        
+    </servlet>
+    
+     
+    <servlet>
+        <servlet-name>Delete_driverProfile</servlet-name>
+        <servlet-class>servlet.Delete_driverProfile</servlet-class>
+        
+    </servlet>
+    
+    
+    
+    
+    
+    
+    
+    
+     <servlet-mapping>
+        <servlet-name>Createdriver</servlet-name>
+        <url-pattern>/created</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>Readedriver</servlet-name>
+        <url-pattern>/read</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>Updatedriver</servlet-name>
+        <url-pattern>/updat</url-pattern>
+    </servlet-mapping>
+    
+    
+     <servlet-mapping>
+        <servlet-name>singleDataButton</servlet-name>
+        <url-pattern>/sdb</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>Deletedriver</servlet-name>
+        <url-pattern>/delet</url-pattern>
+    </servlet-mapping>
+    
+     <servlet-mapping>
+        <servlet-name>login_driver</servlet-name>
+        <url-pattern>/log</url-pattern>
+    </servlet-mapping>
+    
+     <servlet-mapping>
+        <servlet-name>Update_driverProfile</servlet-name>
+        <url-pattern>/udp</url-pattern>
+    </servlet-mapping>
+    
+     <servlet-mapping>
+        <servlet-name>Delete_driverProfile</servlet-name>
+        <url-pattern>/ddp</url-pattern>
+    </servlet-mapping>
+    
+    
+    <servlet>
+	<servlet-name>adduser</servlet-name>
+	<servlet-class>servlet.adduser</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>adduser</servlet-name>
+		<url-pattern>/addu1</url-pattern>
+	
+	</servlet-mapping>
+	
+	
+	<servlet>
+		<servlet-name>login</servlet-name>
+		<servlet-class>servlet.login</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+		<servlet-name>login</servlet-name>
+		<url-pattern>/log1</url-pattern>
+	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>updateuser</servlet-name>
+		<servlet-class>servlet.updateuser</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+		<servlet-name>updateuser</servlet-name>
+		<url-pattern>/updateuser1</url-pattern>
+	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>deleteuser</servlet-name>
+		<servlet-class>servlet.deleteuser</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+		<servlet-name>deleteuser</servlet-name>
+		<url-pattern>/deleteuser1</url-pattern>
+	
+	</servlet-mapping>
+	    
+<!-- package-Punsara -->
+<servlet>
+	<servlet-name>addPackage</servlet-name>
+	<servlet-class>servlet.addPackage</servlet-class>
+</servlet>
+
+<servlet-mapping>
+<servlet-name>addPackage</servlet-name>
+<url-pattern>/addpck</url-pattern>
+</servlet-mapping>
+
+
+
+<servlet>
+	<servlet-name>adminPackage</servlet-name>
+	<servlet-class>servlet.adminPackage</servlet-class>
+</servlet>
+
+<servlet-mapping>
+<servlet-name>adminPackage</servlet-name>
+<url-pattern>/packadmn</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+	<servlet-name>singleDataBtn</servlet-name>
+	<servlet-class>servlet.singleDataBtn</servlet-class>
+</servlet>
+
+<servlet-mapping>
+<servlet-name>singleDataBtn</servlet-name>
+<url-pattern>/singlebtn</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+	<servlet-name>updatePackage</servlet-name>
+	<servlet-class>servlet.updatePackage</servlet-class>
+</servlet>
+
+<servlet-mapping>
+<servlet-name>updatePackage</servlet-name>
+<url-pattern>/updtpack</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+	<servlet-name>deletePackage</servlet-name>
+	<servlet-class>servlet.deletePackage</servlet-class>
+</servlet>
+
+<servlet-mapping>
+<servlet-name>deletePackage</servlet-name>
+<url-pattern>/dltpack</url-pattern>
+</servlet-mapping>
+
+<servlet>
+	<servlet-name>cusDelete</servlet-name>
+	<servlet-class>servlet.cusDelete</servlet-class>
+</servlet>
+
+<servlet-mapping>
+<servlet-name>cusDelete</servlet-name>
+<url-pattern>/cusdel</url-pattern>
+</servlet-mapping>
+
+<servlet>
+	<servlet-name>customerPackage</servlet-name>
+	<servlet-class>servlet.customerPackage</servlet-class>
+</servlet>
+
+<servlet-mapping>
+<servlet-name>customerPackage</servlet-name>
+<url-pattern>/cp</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+	<servlet-name>updateCustomer</servlet-name>
+	<servlet-class>servlet.updateCustomer</servlet-class>
+</servlet>
+
+<servlet-mapping>
+<servlet-name>updateCustomer</servlet-name>
+<url-pattern>/uc</url-pattern>
+</servlet-mapping>
+
+<servlet>
+		<servlet-name>displayuserafterupdate</servlet-name>
+		<servlet-class>servlet.displayuserafterupdate</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+		<servlet-name>displayuserafterupdate</servlet-name>
+		<url-pattern>/displayuserafterupdate11</url-pattern>
+	
+	</servlet-mapping>
+</web-app>
