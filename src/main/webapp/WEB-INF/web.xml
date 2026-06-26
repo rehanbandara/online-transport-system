@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app 
+    xmlns="http://xmlns.jcp.org/xml/ns/javaee" 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://xmlns.jcp.org/xml/ns/javaee 
+        http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+    version="3.1">
+
+	 <!-- Common -->
+    <display-name>Online Transport System</display-name>
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+   
+	<!-- Passenger - Kevin -->
+    <!-- Servlet Definitions --> 
+    <servlet>
+        <servlet-name>CreateRide</servlet-name>
+        <servlet-class>servlet.CreateRide</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ReadRide</servlet-name>
+        <servlet-class>servlet.ReadRide</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>UpdateRide</servlet-name>
+        <servlet-class>servlet.UpdateRide</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>DeleteRide</servlet-name>
+        <servlet-class>servlet.DeleteRide</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ViewPassengerProfile</servlet-name>
+        <servlet-class>servlet.ViewPassengerProfile</servlet-class>
+    </servlet>
+
+	<!-- Passenger - Kevin -->
+    <!-- Servlet Mappings -->
+    <servlet-mapping>
+        <servlet-name>CreateRide</servlet-name>
+        <url-pattern>/createride</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ReadRide</servlet-name>
+        <url-pattern>/readride</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>UpdateRide</servlet-name>
+        <url-pattern>/updateride</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>DeleteRide</servlet-name>
+        <url-pattern>/deleteride</url-pattern>
+    </servlet-mapping>
+	
+    
+
+
+
+</web-app>
